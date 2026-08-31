@@ -1,0 +1,17 @@
+# WordPress runtime (docker volumes / local uploads)
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/plugins/
+wp-content/mu-plugins/acf/
+.htaccess
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Env
+.env
+.env.local
