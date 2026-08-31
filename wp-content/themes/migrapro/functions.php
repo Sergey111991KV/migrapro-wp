@@ -1,10 +1,12 @@
 <?php
 /**
- * Theme bootstrap stub. Full setup lands on feature/header-hero.
+ * МИГРАПРО theme bootstrap.
  *
  * @package Migrapro
  */
 
-add_action('after_setup_theme', static function (): void {
-  add_theme_support('title-tag');
-});
+declare(strict_types=1);
+
+require_once get_template_directory() . '/inc/helpers.php';
+require_once get_template_directory() . '/inc/setup.php';
+require_once get_template_directory() . '/inc/acf-fields.php';
