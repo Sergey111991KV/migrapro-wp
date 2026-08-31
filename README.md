@@ -20,7 +20,13 @@ docker compose up -d
 
 Open [http://localhost:8088](http://localhost:8088).
 
-Admin (after setup script): see credentials printed by `wp-setup.sh`.
+Admin (after setup script):
+
+- URL: http://localhost:8088/wp-admin
+- Login: `admin`
+- Password: `MigraProDemo2026`
+
+Public demo (Cloudflare tunnel, requires the Docker stack to stay up): https://rebel-touched-reed-showers.trycloudflare.com/
 
 ## Install the theme on an existing WordPress
 

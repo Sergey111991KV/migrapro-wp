@@ -79,6 +79,7 @@ $phone_href = 'tel:' . preg_replace('/[^\d+]/', '', $phone);
         'depth' => 2,
       ]);
       ?>
+      <a class="btn btn--cta header__cta-mobile" href="<?php echo esc_url($cta_url); ?>"><?php echo esc_html($cta_text); ?></a>
     </nav>
   </div>
 </header>

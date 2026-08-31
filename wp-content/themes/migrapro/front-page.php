@@ -50,11 +50,13 @@ $coverage = (string) migrapro_field('hero_coverage', 'РАБОТАЕМ ПО МО
         <div class="hero__visual">
           <img src="<?php echo esc_url($image_url); ?>" alt="" width="640" height="360">
         </div>
-        <h1 id="hero-title" class="hero__title"><?php echo esc_html($title); ?></h1>
-        <p class="hero__lead">
-          <?php echo esc_html($text); ?>
-          <a class="hero__path" href="<?php echo esc_url($path_url); ?>"><?php echo esc_html($path_label); ?></a>
-        </p>
+        <div class="hero__copy">
+          <h1 id="hero-title" class="hero__title"><?php echo esc_html($title); ?></h1>
+          <p class="hero__lead">
+            <?php echo esc_html($text); ?>
+            <a class="hero__path" href="<?php echo esc_url($path_url); ?>"><?php echo esc_html($path_label); ?></a>
+          </p>
+        </div>
       </div>
 
       <div class="hero__cards">
